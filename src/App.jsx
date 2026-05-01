@@ -2,8 +2,8 @@
 import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
-import RollNumber from './Page/RollNumber'
-import MarkDetails from './Page/MarkDetails'
+import RollNumber from './page/RollNumber'
+import MarkDetails from './page/MarkDetails'
 
 
 function App() {
